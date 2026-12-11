@@ -1,0 +1,6 @@
+Veilocity Android v2.80.91 — Translation persistence across app restarts
+- Translation cache files now use stable archive page identities, rather than the loopback server's random port.
+- Existing country and general-page translations saved under older port-specific keys are located and migrated on first access.
+- Cached JSON is adapted to the current local URL when read, preserving existing JavaScript validation.
+- No archive HTML or translation UI redesign.
+Validation: source inspected; Gradle compilation depends on local SDK and cached dependencies.

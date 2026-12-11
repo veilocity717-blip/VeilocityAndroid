@@ -1,0 +1,5 @@
+# v2.80.88 — Country translation layout, retention, shared language
+
+Based on uploaded v2.80.87. Country translations now update text nodes in the original document rather than displaying a cloned overlay. Original restores the exact original text nodes; links, images, CSS and page layout remain in the live document. Saved translations are restored automatically for the selected global language when available, and changing the country destination language writes the existing shared language preference used by Home, Court, Library and Downloads. Translation caches remain page/source/target specific and original archive files are unchanged. Country source detection still relies on HTML lang and limited script heuristics, not robust language identification. Manual Translate and View saved remain available.
+
+This is an experimental build: Android compilation and on-device regression testing were not performed. Test Arabic/English country indexes, save/reopen, shared-language navigation, links and images.
